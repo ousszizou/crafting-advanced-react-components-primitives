@@ -36,3 +36,14 @@ export const ForwardingRef: Story = {
     );
   },
 };
+
+export const CloningElement: Story = {
+  name: "Slot Cloning Element",
+  render: () => (
+    <Slot aria-label="Slot Element" className="slot-class-name">
+      <button type="button" className="button-class-name">
+        Cloned Element
+      </button>
+    </Slot>
+  ),
+};
