@@ -1,18 +1,21 @@
 {
-  "name": "@repo/primitives-slot",
-  "type": "module",
-  "exports": "./src/slot.tsx",
-  "dependencies": {
-    "@repo/typescript-config": "workspace:*",
-    "@storybook/react": "^8.3.6"
-  },
-  "peerDependencies": {
-    "@types/react": "^16.8 || ^17.0 || ^18.0",
-    "react": "^16.8 || ^17.0 || ^18.0"
-  },
-  "peerDependenciesMeta": {
-    "@types/react": {
-      "optional": true
-    }
-  }
+	"name": "@repo/primitives-slot",
+	"type": "module",
+	"exports": "./src/slot.tsx",
+	"scripts": {
+		"test": "vitest"
+	},
+	"dependencies": {
+		"@repo/typescript-config": "workspace:*",
+		"@storybook/react": "^8.3.6"
+	},
+	"peerDependencies": {
+		"@types/react": "^16.8 || ^17.0 || ^18.0",
+		"react": "^16.8 || ^17.0 || ^18.0"
+	},
+	"peerDependenciesMeta": {
+		"@types/react": {
+			"optional": true
+		}
+	}
 }
