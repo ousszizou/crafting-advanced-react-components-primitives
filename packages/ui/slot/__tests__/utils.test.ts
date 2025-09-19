@@ -22,3 +22,23 @@ test("merges event handlers from both slotProps and childProps", async () => {
   expect(childClick).toHaveBeenCalledTimes(1);
   expect(callOrder).toEqual(['slot', 'child']);
 });
+
+test("merges styles from both slotProps and childProps, with childProps taking precedence", () => {
+    const slotProps = { style: { color: "blue", fontSize: "14px" } };
+    const childProps = { style: { color: "red", padding: "5px" } };
+    const result = mergeProps(slotProps, childProps);
+
+    expect(result.style).toEqual({
+      color: "red",
+      fontSize: "14px",
+      padding: "5px",
+    });
+  });
+
+test("concatenates class names from both slotProps and childProps", () => {
+  const slotProps = { className: "btn-primary" };
+  const childProps = { className: "btn-large" };
+  const result = mergeProps(slotProps, childProps);
+
+  expect(result.className).toBe("btn-primary btn-large");
+});
